@@ -8,7 +8,7 @@
 #include "Common.h"
 #include "GameFuncs.h"
 #include "CInput.h"
-#include "debugspeed.h"
+#include "Debugspeed.h"
 
 
 void StageSelect()

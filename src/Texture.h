@@ -1,7 +1,7 @@
 #ifndef TEXTURE_H
 #define TEXTURE_H
 
-#include "defines.h"
+#include "Defines.h"
 #include "math.h"
 #include "misc.h"
 #include "video.h"
